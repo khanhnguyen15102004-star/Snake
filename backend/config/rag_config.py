@@ -26,7 +26,7 @@ class RagConfig:
     
     # Re-ranking configurations
     USE_RERANKING = False
-    CROSS_ENCODER_MODEL = "cross-encoder/ms-marco-MiniLM-L-12-v22"
+    CROSS_ENCODER_MODEL = "cross-encoder/ms-marco-MiniLM-L-12-v2"
     
     # Với chunk size lớn (110-300 words), mỗi chunk chứa nhiều thông tin
     # → Cần ít chunks hơn để đủ context
@@ -57,7 +57,7 @@ class RagConfig:
         "Bao gồm các thông tin sau:\n"
         "1. Đặc điểm nhận dạng (màu sắc, hình dáng, kích thước)\n"
         "2. Môi trường sống và phân bố địa lý\n"
-        "3. Mức độ nguy hiểm (có độc hay không, độc tínhnh)\n"
+        "3. Mức độ nguy hiểm (có độc hay không, độc tính)\n"
     )
     
     # Prompt 2: Có cả ảnh và câu hỏi -> Trả lời câu hỏi cụ thểthể

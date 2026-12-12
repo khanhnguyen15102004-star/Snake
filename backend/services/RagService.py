@@ -516,4 +516,4 @@ class RagService:
             "Query processed successfully!"
         )
 
-        return resultlt
+        return result

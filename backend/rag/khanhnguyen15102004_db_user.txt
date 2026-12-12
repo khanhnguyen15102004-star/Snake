@@ -1,3 +1,0 @@
-khanhnguyen15102004_db_user
-wyZkqgnvEQI5oOuN
-mongodb+srv://khanhnguyen15102004_db_user:<db_password>@cluster0.us42pll.mongodb.net/?appName=Cluster0
